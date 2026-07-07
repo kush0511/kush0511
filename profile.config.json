@@ -10,6 +10,7 @@
     {
       "track": "01",
       "name": "Singapore Public Data Atlas",
+      "shortName": "Atlas",
       "repo": "https://github.com/kush0511/singapore-public-data-atlas",
       "page": "https://kush0511.github.io/singapore-public-data-atlas/",
       "stack": "HTML",
@@ -18,6 +19,7 @@
     {
       "track": "02",
       "name": "SORA Rates",
+      "shortName": "SORA",
       "repo": "https://github.com/kush0511/sora-rates",
       "page": "https://kush0511.github.io/sora-rates/",
       "stack": "CSS",
@@ -26,6 +28,7 @@
     {
       "track": "03",
       "name": "SPY Valuation Bands",
+      "shortName": "SPY Bands",
       "repo": "https://github.com/kush0511/spy-valuation-bands",
       "page": "https://kush0511.github.io/spy-valuation-bands/",
       "stack": "TypeScript",
@@ -36,6 +39,7 @@
     {
       "track": "04",
       "name": "edge-prop-scraper",
+      "shortName": "EdgeProp",
       "repo": "https://github.com/kush0511/edge-prop-scraper",
       "stack": "HTML",
       "description": "EdgeProp SG property-data scraper."
@@ -43,6 +47,7 @@
     {
       "track": "05",
       "name": "Info-Retrieval-Group-Project",
+      "shortName": "IR Project",
       "repo": "https://github.com/AtrikDas/Info-Retrieval-Group-Project",
       "stack": "Roff",
       "description": "Information retrieval group project."
@@ -50,6 +55,7 @@
     {
       "track": "06",
       "name": "IntelligentAgents",
+      "shortName": "Agents",
       "repo": "https://github.com/kush0511/IntelligentAgents",
       "stack": "Java",
       "description": "Policy and value iteration agent for Mazeworld."

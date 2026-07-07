@@ -1,0 +1,7 @@
+<svg width="222" height="42" viewBox="0 0 222 42" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="05 IR Project">
+  <rect width="222" height="42" rx="0" fill="#050505"/>
+  <rect x="1" y="1" width="220" height="40" stroke="#C9D0D7" stroke-opacity="0.65" stroke-width="2"/>
+  <rect x="0" y="0" width="66" height="42" fill="#C9D0D7"/>
+  <text x="18" y="27" fill="#050505" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="900" letter-spacing="2">05</text>
+  <text x="84" y="27" fill="#EDF2F6" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="900" letter-spacing="2">IR PROJECT</text>
+</svg>
