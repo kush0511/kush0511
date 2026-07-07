@@ -1,0 +1,85 @@
+<svg width="1400" height="360" viewBox="0 0 1400 360" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">RAM-inspired profile console</title>
+  <desc id="desc">A black, gold, and chrome studio-console banner for Kushal's GitHub profile.</desc>
+  <defs>
+    <linearGradient id="gold" x1="183" y1="28" x2="1254" y2="331" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFF2A8"/>
+      <stop offset="0.31" stop-color="#D7A83B"/>
+      <stop offset="0.62" stop-color="#8D6722"/>
+      <stop offset="1" stop-color="#FFE29A"/>
+    </linearGradient>
+    <linearGradient id="chrome" x1="57" y1="40" x2="1360" y2="302" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F7FAFF"/>
+      <stop offset="0.22" stop-color="#8D98A5"/>
+      <stop offset="0.48" stop-color="#F9FBFF"/>
+      <stop offset="0.76" stop-color="#6D7784"/>
+      <stop offset="1" stop-color="#EEF3F7"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(700 184) rotate(90) scale(260 710)">
+      <stop stop-color="#C9A34E" stop-opacity="0.52"/>
+      <stop offset="0.52" stop-color="#151515" stop-opacity="0.2"/>
+      <stop offset="1" stop-color="#050505" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="softShadow" x="-20%" y="-40%" width="140%" height="180%" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="18" stdDeviation="18" flood-color="#000000" flood-opacity="0.42"/>
+    </filter>
+  </defs>
+
+  <rect width="1400" height="360" rx="34" fill="#050505"/>
+  <rect x="1" y="1" width="1398" height="358" rx="33" stroke="url(#chrome)" stroke-opacity="0.36" stroke-width="2"/>
+  <rect width="1400" height="360" rx="34" fill="url(#glow)"/>
+
+  <path d="M84 257C215 194 319 183 460 218C578 247 656 291 789 261C915 233 1017 143 1315 119" stroke="url(#gold)" stroke-width="2.5" stroke-opacity="0.95"/>
+  <path d="M84 278C229 237 344 234 475 257C596 278 700 308 831 286C978 260 1087 202 1317 192" stroke="#AEB7C1" stroke-width="1.4" stroke-opacity="0.68"/>
+
+  <g opacity="0.28">
+    <path d="M0 294H1400" stroke="#C8CED6"/>
+    <path d="M0 240H1400" stroke="#C8CED6"/>
+    <path d="M0 186H1400" stroke="#C8CED6"/>
+    <path d="M0 132H1400" stroke="#C8CED6"/>
+    <path d="M0 78H1400" stroke="#C8CED6"/>
+    <path d="M152 0V360" stroke="#C8CED6"/>
+    <path d="M332 0V360" stroke="#C8CED6"/>
+    <path d="M512 0V360" stroke="#C8CED6"/>
+    <path d="M692 0V360" stroke="#C8CED6"/>
+    <path d="M872 0V360" stroke="#C8CED6"/>
+    <path d="M1052 0V360" stroke="#C8CED6"/>
+    <path d="M1232 0V360" stroke="#C8CED6"/>
+  </g>
+
+  <g filter="url(#softShadow)">
+    <rect x="70" y="60" width="348" height="168" rx="24" fill="#0D0D0D" stroke="url(#chrome)" stroke-opacity="0.36"/>
+    <text x="94" y="108" fill="#D7A83B" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" letter-spacing="4">PROFILE CONSOLE</text>
+    <text x="94" y="160" fill="#F4F4F0" font-family="Arial, Helvetica, sans-serif" font-size="54" font-weight="800" letter-spacing="-1">KUSHAL</text>
+    <text x="96" y="198" fill="#AEB7C1" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="600">markets · public data · useful interfaces</text>
+  </g>
+
+  <g transform="translate(500 58)">
+    <rect x="0" y="0" width="820" height="58" rx="14" fill="#111111" stroke="#AEB7C1" stroke-opacity="0.28"/>
+    <rect x="18" y="18" width="118" height="22" rx="11" fill="url(#gold)"/>
+    <rect x="158" y="18" width="170" height="22" rx="11" fill="#272727" stroke="#AEB7C1" stroke-opacity="0.38"/>
+    <rect x="350" y="18" width="262" height="22" rx="11" fill="#272727" stroke="#AEB7C1" stroke-opacity="0.38"/>
+    <rect x="634" y="18" width="166" height="22" rx="11" fill="#272727" stroke="#AEB7C1" stroke-opacity="0.38"/>
+  </g>
+
+  <g transform="translate(500 145)">
+    <rect x="0" y="0" width="254" height="126" rx="18" fill="#0D0D0D" stroke="#D7A83B" stroke-opacity="0.5"/>
+    <text x="22" y="38" fill="#D7A83B" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" letter-spacing="3">LIVE PAGE 01</text>
+    <text x="22" y="74" fill="#F7FAFF" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="800">Singapore Atlas</text>
+    <text x="22" y="101" fill="#AEB7C1" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="600">public data explorer</text>
+  </g>
+
+  <g transform="translate(783 145)">
+    <rect x="0" y="0" width="254" height="126" rx="18" fill="#0D0D0D" stroke="#D7A83B" stroke-opacity="0.5"/>
+    <text x="22" y="38" fill="#D7A83B" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" letter-spacing="3">LIVE PAGE 02</text>
+    <text x="22" y="74" fill="#F7FAFF" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="800">SORA Rates</text>
+    <text x="22" y="101" fill="#AEB7C1" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="600">rate monitor</text>
+  </g>
+
+  <g transform="translate(1066 145)">
+    <rect x="0" y="0" width="254" height="126" rx="18" fill="#0D0D0D" stroke="#D7A83B" stroke-opacity="0.5"/>
+    <text x="22" y="38" fill="#D7A83B" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" letter-spacing="3">LIVE PAGE 03</text>
+    <text x="22" y="74" fill="#F7FAFF" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="800">SPX Valuation</text>
+    <text x="22" y="101" fill="#AEB7C1" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="600">earnings bands</text>
+  </g>
+</svg>
