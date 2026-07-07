@@ -1,85 +1,124 @@
-<svg width="1400" height="360" viewBox="0 0 1400 360" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
-  <title id="title">RAM-inspired profile console</title>
-  <desc id="desc">A black, gold, and chrome studio-console banner for Kushal's GitHub profile.</desc>
+<svg width="1400" height="430" viewBox="0 0 1400 430" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Random Access Projects console</title>
+  <desc id="desc">A black, gold, and chrome GitHub profile banner with robot helmets and live project panels.</desc>
   <defs>
-    <linearGradient id="gold" x1="183" y1="28" x2="1254" y2="331" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#FFF2A8"/>
-      <stop offset="0.31" stop-color="#D7A83B"/>
-      <stop offset="0.62" stop-color="#8D6722"/>
-      <stop offset="1" stop-color="#FFE29A"/>
+    <linearGradient id="gold" x1="130" y1="12" x2="674" y2="398" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFF6B8"/>
+      <stop offset="0.18" stop-color="#D7A83B"/>
+      <stop offset="0.5" stop-color="#7D5519"/>
+      <stop offset="0.78" stop-color="#EAC35C"/>
+      <stop offset="1" stop-color="#FFF1AD"/>
     </linearGradient>
-    <linearGradient id="chrome" x1="57" y1="40" x2="1360" y2="302" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#F7FAFF"/>
-      <stop offset="0.22" stop-color="#8D98A5"/>
-      <stop offset="0.48" stop-color="#F9FBFF"/>
-      <stop offset="0.76" stop-color="#6D7784"/>
+    <linearGradient id="silver" x1="734" y1="33" x2="1270" y2="395" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFFFF"/>
+      <stop offset="0.2" stop-color="#8C98A8"/>
+      <stop offset="0.47" stop-color="#F7FAFF"/>
+      <stop offset="0.72" stop-color="#5E6875"/>
       <stop offset="1" stop-color="#EEF3F7"/>
     </linearGradient>
-    <radialGradient id="glow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(700 184) rotate(90) scale(260 710)">
-      <stop stop-color="#C9A34E" stop-opacity="0.52"/>
-      <stop offset="0.52" stop-color="#151515" stop-opacity="0.2"/>
+    <linearGradient id="chrome" x1="52" y1="33" x2="1359" y2="381" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F7FAFF"/>
+      <stop offset="0.16" stop-color="#717B87"/>
+      <stop offset="0.36" stop-color="#F9FBFF"/>
+      <stop offset="0.59" stop-color="#626C78"/>
+      <stop offset="0.83" stop-color="#F2F5F7"/>
+      <stop offset="1" stop-color="#6F7883"/>
+    </linearGradient>
+    <radialGradient id="goldGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(466 202) rotate(90) scale(250 420)">
+      <stop stop-color="#D7A83B" stop-opacity="0.72"/>
+      <stop offset="0.45" stop-color="#15100A" stop-opacity="0.42"/>
       <stop offset="1" stop-color="#050505" stop-opacity="0"/>
     </radialGradient>
-    <filter id="softShadow" x="-20%" y="-40%" width="140%" height="180%" color-interpolation-filters="sRGB">
-      <feDropShadow dx="0" dy="18" stdDeviation="18" flood-color="#000000" flood-opacity="0.42"/>
+    <radialGradient id="silverGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(949 202) rotate(90) scale(250 420)">
+      <stop stop-color="#D9E1EA" stop-opacity="0.52"/>
+      <stop offset="0.48" stop-color="#10141A" stop-opacity="0.38"/>
+      <stop offset="1" stop-color="#050505" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="shadow" x="-20%" y="-40%" width="140%" height="190%" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="22" stdDeviation="20" flood-color="#000000" flood-opacity="0.58"/>
     </filter>
+    <clipPath id="visorGold">
+      <path d="M183 204C196 142 251 100 329 93C395 88 455 112 494 156C515 180 520 211 504 234C465 246 410 253 342 254C278 255 224 247 183 232C179 223 179 214 183 204Z"/>
+    </clipPath>
+    <clipPath id="visorSilver">
+      <path d="M895 156C934 112 994 88 1060 93C1138 100 1193 142 1206 204C1210 214 1210 223 1206 232C1165 247 1111 255 1047 254C979 253 924 246 885 234C869 211 874 180 895 156Z"/>
+    </clipPath>
   </defs>
 
-  <rect width="1400" height="360" rx="34" fill="#050505"/>
-  <rect x="1" y="1" width="1398" height="358" rx="33" stroke="url(#chrome)" stroke-opacity="0.36" stroke-width="2"/>
-  <rect width="1400" height="360" rx="34" fill="url(#glow)"/>
+  <rect width="1400" height="430" rx="34" fill="#050505"/>
+  <rect x="1" y="1" width="1398" height="428" rx="33" stroke="url(#chrome)" stroke-opacity="0.55" stroke-width="2"/>
+  <rect width="1400" height="430" rx="34" fill="url(#goldGlow)"/>
+  <rect width="1400" height="430" rx="34" fill="url(#silverGlow)"/>
 
-  <path d="M84 257C215 194 319 183 460 218C578 247 656 291 789 261C915 233 1017 143 1315 119" stroke="url(#gold)" stroke-width="2.5" stroke-opacity="0.95"/>
-  <path d="M84 278C229 237 344 234 475 257C596 278 700 308 831 286C978 260 1087 202 1317 192" stroke="#AEB7C1" stroke-width="1.4" stroke-opacity="0.68"/>
-
-  <g opacity="0.28">
+  <g opacity="0.22">
+    <path d="M0 346H1400" stroke="#C8CED6"/>
     <path d="M0 294H1400" stroke="#C8CED6"/>
-    <path d="M0 240H1400" stroke="#C8CED6"/>
-    <path d="M0 186H1400" stroke="#C8CED6"/>
-    <path d="M0 132H1400" stroke="#C8CED6"/>
-    <path d="M0 78H1400" stroke="#C8CED6"/>
-    <path d="M152 0V360" stroke="#C8CED6"/>
-    <path d="M332 0V360" stroke="#C8CED6"/>
-    <path d="M512 0V360" stroke="#C8CED6"/>
-    <path d="M692 0V360" stroke="#C8CED6"/>
-    <path d="M872 0V360" stroke="#C8CED6"/>
-    <path d="M1052 0V360" stroke="#C8CED6"/>
-    <path d="M1232 0V360" stroke="#C8CED6"/>
+    <path d="M0 242H1400" stroke="#C8CED6"/>
+    <path d="M0 190H1400" stroke="#C8CED6"/>
+    <path d="M0 138H1400" stroke="#C8CED6"/>
+    <path d="M0 86H1400" stroke="#C8CED6"/>
+    <path d="M152 0V430" stroke="#C8CED6"/>
+    <path d="M332 0V430" stroke="#C8CED6"/>
+    <path d="M512 0V430" stroke="#C8CED6"/>
+    <path d="M692 0V430" stroke="#C8CED6"/>
+    <path d="M872 0V430" stroke="#C8CED6"/>
+    <path d="M1052 0V430" stroke="#C8CED6"/>
+    <path d="M1232 0V430" stroke="#C8CED6"/>
   </g>
 
-  <g filter="url(#softShadow)">
-    <rect x="70" y="60" width="348" height="168" rx="24" fill="#0D0D0D" stroke="url(#chrome)" stroke-opacity="0.36"/>
-    <text x="94" y="108" fill="#D7A83B" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" letter-spacing="4">PROFILE CONSOLE</text>
-    <text x="94" y="160" fill="#F4F4F0" font-family="Arial, Helvetica, sans-serif" font-size="54" font-weight="800" letter-spacing="-1">KUSHAL</text>
-    <text x="96" y="198" fill="#AEB7C1" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="600">markets · public data · useful interfaces</text>
+  <path d="M86 306C193 244 303 225 450 246C582 265 652 330 795 294C934 259 1007 149 1314 111" stroke="url(#gold)" stroke-width="3" stroke-opacity="0.95"/>
+  <path d="M86 330C221 285 347 284 475 307C604 330 705 351 838 320C982 287 1092 226 1315 202" stroke="url(#silver)" stroke-width="1.6" stroke-opacity="0.74"/>
+
+  <g filter="url(#shadow)">
+    <path d="M156 228C160 129 227 62 327 54C428 46 510 97 539 188C554 237 530 294 484 324C437 354 231 353 187 322C164 305 153 266 156 228Z" fill="#0A0A0A" stroke="url(#gold)" stroke-width="2.5"/>
+    <path d="M183 204C196 142 251 100 329 93C395 88 455 112 494 156C515 180 520 211 504 234C465 246 410 253 342 254C278 255 224 247 183 232C179 223 179 214 183 204Z" fill="url(#gold)"/>
+    <g clip-path="url(#visorGold)" opacity="0.34">
+      <path d="M193 233L514 139" stroke="#FFF9C9" stroke-width="12"/>
+      <path d="M182 257L507 166" stroke="#2D1B06" stroke-width="18"/>
+      <path d="M232 105L391 257" stroke="#FFE37C" stroke-width="8"/>
+    </g>
+    <path d="M214 286C276 302 428 302 483 281" stroke="#D7A83B" stroke-width="8" stroke-linecap="round" opacity="0.72"/>
+    <path d="M225 314C285 326 420 327 471 312" stroke="#FFF2A8" stroke-width="3" stroke-linecap="round" opacity="0.55"/>
   </g>
 
-  <g transform="translate(500 58)">
-    <rect x="0" y="0" width="820" height="58" rx="14" fill="#111111" stroke="#AEB7C1" stroke-opacity="0.28"/>
-    <rect x="18" y="18" width="118" height="22" rx="11" fill="url(#gold)"/>
-    <rect x="158" y="18" width="170" height="22" rx="11" fill="#272727" stroke="#AEB7C1" stroke-opacity="0.38"/>
-    <rect x="350" y="18" width="262" height="22" rx="11" fill="#272727" stroke="#AEB7C1" stroke-opacity="0.38"/>
-    <rect x="634" y="18" width="166" height="22" rx="11" fill="#272727" stroke="#AEB7C1" stroke-opacity="0.38"/>
+  <g filter="url(#shadow)">
+    <path d="M861 188C890 97 972 46 1073 54C1173 62 1240 129 1244 228C1247 266 1236 305 1213 322C1169 353 963 354 916 324C870 294 846 237 861 188Z" fill="#0A0A0A" stroke="url(#silver)" stroke-width="2.5"/>
+    <path d="M895 156C934 112 994 88 1060 93C1138 100 1193 142 1206 204C1210 214 1210 223 1206 232C1165 247 1111 255 1047 254C979 253 924 246 885 234C869 211 874 180 895 156Z" fill="url(#silver)"/>
+    <g clip-path="url(#visorSilver)" opacity="0.36">
+      <path d="M884 144L1214 241" stroke="#FFFFFF" stroke-width="13"/>
+      <path d="M892 174L1210 270" stroke="#252B33" stroke-width="18"/>
+      <path d="M1006 92L1156 252" stroke="#FFFFFF" stroke-width="8"/>
+    </g>
+    <path d="M916 281C971 302 1123 302 1185 286" stroke="#C9D0D7" stroke-width="8" stroke-linecap="round" opacity="0.72"/>
+    <path d="M928 312C979 327 1114 326 1174 314" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" opacity="0.55"/>
   </g>
 
-  <g transform="translate(500 145)">
-    <rect x="0" y="0" width="254" height="126" rx="18" fill="#0D0D0D" stroke="#D7A83B" stroke-opacity="0.5"/>
-    <text x="22" y="38" fill="#D7A83B" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" letter-spacing="3">LIVE PAGE 01</text>
-    <text x="22" y="74" fill="#F7FAFF" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="800">Singapore Atlas</text>
-    <text x="22" y="101" fill="#AEB7C1" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="600">public data explorer</text>
+  <g transform="translate(520 44)" filter="url(#shadow)">
+    <rect x="0" y="0" width="360" height="82" rx="18" fill="#0C0C0C" stroke="url(#chrome)" stroke-opacity="0.44"/>
+    <text x="24" y="34" fill="#D7A83B" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="800" letter-spacing="4">RANDOM ACCESS</text>
+    <text x="24" y="66" fill="#F7FAFF" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="900" letter-spacing="-0.5">PROJECTS</text>
+    <rect x="230" y="21" width="18" height="38" rx="4" fill="#D7A83B"/>
+    <rect x="258" y="12" width="18" height="47" rx="4" fill="#F1D37A"/>
+    <rect x="286" y="29" width="18" height="30" rx="4" fill="#C9D0D7"/>
+    <rect x="314" y="18" width="18" height="41" rx="4" fill="#FFFFFF"/>
   </g>
 
-  <g transform="translate(783 145)">
-    <rect x="0" y="0" width="254" height="126" rx="18" fill="#0D0D0D" stroke="#D7A83B" stroke-opacity="0.5"/>
-    <text x="22" y="38" fill="#D7A83B" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" letter-spacing="3">LIVE PAGE 02</text>
-    <text x="22" y="74" fill="#F7FAFF" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="800">SORA Rates</text>
-    <text x="22" y="101" fill="#AEB7C1" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="600">rate monitor</text>
+  <g transform="translate(430 330)">
+    <rect x="0" y="0" width="540" height="54" rx="14" fill="#101010" stroke="#AEB7C1" stroke-opacity="0.32"/>
+    <rect x="18" y="18" width="120" height="18" rx="9" fill="url(#gold)"/>
+    <rect x="152" y="18" width="96" height="18" rx="9" fill="#2D2D2D" stroke="#C9D0D7" stroke-opacity="0.36"/>
+    <rect x="262" y="18" width="96" height="18" rx="9" fill="#2D2D2D" stroke="#C9D0D7" stroke-opacity="0.36"/>
+    <rect x="372" y="18" width="150" height="18" rx="9" fill="#2D2D2D" stroke="#C9D0D7" stroke-opacity="0.36"/>
   </g>
 
-  <g transform="translate(1066 145)">
-    <rect x="0" y="0" width="254" height="126" rx="18" fill="#0D0D0D" stroke="#D7A83B" stroke-opacity="0.5"/>
-    <text x="22" y="38" fill="#D7A83B" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" letter-spacing="3">LIVE PAGE 03</text>
-    <text x="22" y="74" fill="#F7FAFF" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="800">SPX Valuation</text>
-    <text x="22" y="101" fill="#AEB7C1" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="600">earnings bands</text>
+  <g transform="translate(85 365)">
+    <text x="0" y="0" fill="#D7A83B" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="800" letter-spacing="3">MARKETS</text>
+    <text x="110" y="0" fill="#C9D0D7" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="800" letter-spacing="3">PUBLIC DATA</text>
+    <text x="280" y="0" fill="#D7A83B" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="800" letter-spacing="3">AUTOMATION</text>
+  </g>
+
+  <g transform="translate(975 365)">
+    <text x="0" y="0" fill="#C9D0D7" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="800" letter-spacing="3">LIVE PAGES</text>
+    <text x="150" y="0" fill="#D7A83B" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="800" letter-spacing="3">PINNED TRACKS</text>
   </g>
 </svg>

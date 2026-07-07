@@ -1,45 +1,50 @@
 <p align="center">
-  <img src="assets/ram-console.svg" alt="Kushal profile console banner inspired by Random Access Memories" width="100%" />
+  <img src="assets/ram-console.svg" alt="Kushal project console" width="100%" />
 </p>
 
-# Hey, I'm Kushal.
+# Random Access Projects
 
-I build data-heavy tools that try to make the useful thing visible first: public-data explorers, market dashboards, finance utilities, and small interfaces that save time.
-
-The profile is styled like a **Random Access Memories-inspired studio console**: dark room, gold trim, chrome edges, and a curated project tracklist.
-
-## Live GitHub Pages
-
-| Project | Launch | Source | Stack | What it does |
-| --- | --- | --- | --- | --- |
-| Singapore Public Data Atlas | [Open page](https://kush0511.github.io/singapore-public-data-atlas/) | [Repo](https://github.com/kush0511/singapore-public-data-atlas) | `HTML` | Interactive atlas for exploring Singapore public `data.gov.sg` datasets. |
-| SORA Rates | [Open page](https://kush0511.github.io/sora-rates/) | [Repo](https://github.com/kush0511/sora-rates) | `CSS` | SORA rate view with a compact, publishable static interface. |
-| SPY Valuation Bands | [Open page](https://kush0511.github.io/spy-valuation-bands/) | [Repo](https://github.com/kush0511/spy-valuation-bands) | `TypeScript` | Chart-first S&P 500 forward P/E valuation bands. |
+**Kushal** — markets / public data / automation  
+Data tools, market dashboards, and small useful interfaces.
 
 <p>
-  <a href="https://kush0511.github.io/singapore-public-data-atlas/"><img alt="Open Singapore Public Data Atlas" src="https://img.shields.io/badge/Open-Singapore%20Atlas-D7A83B?style=for-the-badge&labelColor=090909"></a>
-  <a href="https://kush0511.github.io/sora-rates/"><img alt="Open SORA Rates" src="https://img.shields.io/badge/Open-SORA%20Rates-C9D0D7?style=for-the-badge&labelColor=090909"></a>
-  <a href="https://kush0511.github.io/spy-valuation-bands/"><img alt="Open SPY Valuation Bands" src="https://img.shields.io/badge/Open-SPY%20Valuation-D7A83B?style=for-the-badge&labelColor=090909"></a>
+  <a href="https://kush0511.github.io/singapore-public-data-atlas/"><img alt="Launch Singapore Public Data Atlas" src="https://img.shields.io/badge/Launch%2001-Singapore%20Public%20Data%20Atlas-D7A83B?style=for-the-badge&labelColor=090909"></a>
+  <a href="https://kush0511.github.io/sora-rates/"><img alt="Launch SORA Rates" src="https://img.shields.io/badge/Launch%2002-SORA%20Rates-D7A83B?style=for-the-badge&labelColor=090909"></a>
+  <a href="https://kush0511.github.io/spy-valuation-bands/"><img alt="Launch SPY Valuation Bands" src="https://img.shields.io/badge/Launch%2003-SPY%20Valuation%20Bands-D7A83B?style=for-the-badge&labelColor=090909"></a>
 </p>
 
-## Currently Pinned
+## Live
 
-| Track | Project | Notes |
-| --- | --- | --- |
-| 01 | [singapore-public-data-atlas](https://github.com/kush0511/singapore-public-data-atlas) | Public-data atlas for Singapore datasets. |
-| 02 | [sora-rates](https://github.com/kush0511/sora-rates) | Static rates project. 1 star. |
-| 03 | [spy-valuation-bands](https://github.com/kush0511/spy-valuation-bands) | S&P 500 valuation bands, now chart-first. |
-| 04 | [edge-prop-scraper](https://github.com/kush0511/edge-prop-scraper) | EdgeProp SG property-data scraper. |
-| 05 | [Info-Retrieval-Group-Project](https://github.com/AtrikDas/Info-Retrieval-Group-Project) | Information retrieval group project. |
-| 06 | [IntelligentAgents](https://github.com/kush0511/IntelligentAgents) | Policy and value iteration agent for Mazeworld. |
+| Track | Project | Launch | Source | Stack | Signal |
+| --- | --- | --- | --- | --- | --- |
+| 01 | [Singapore Public Data Atlas](https://kush0511.github.io/singapore-public-data-atlas/) | [launch](https://kush0511.github.io/singapore-public-data-atlas/) | [repo](https://github.com/kush0511/singapore-public-data-atlas) | `HTML` | Singapore public data explorer. |
+| 02 | [SORA Rates](https://kush0511.github.io/sora-rates/) | [launch](https://kush0511.github.io/sora-rates/) | [repo](https://github.com/kush0511/sora-rates) | `CSS` | SORA rate reference. |
+| 03 | [SPY Valuation Bands](https://kush0511.github.io/spy-valuation-bands/) | [launch](https://kush0511.github.io/spy-valuation-bands/) | [repo](https://github.com/kush0511/spy-valuation-bands) | `TypeScript` | S&P 500 forward P/E bands. |
 
-## Signal Chain
+## Pinned
 
-`markets` / `public data` / `automation` / `static publishing` / `small tools with sharp edges sanded down`
+| Track | Project | Launch | Source | Stack | Signal |
+| --- | --- | --- | --- | --- | --- |
+| 04 | [edge-prop-scraper](https://github.com/kush0511/edge-prop-scraper) | repo only | [repo](https://github.com/kush0511/edge-prop-scraper) | `HTML` | EdgeProp SG property-data scraper. |
+| 05 | [Info-Retrieval-Group-Project](https://github.com/AtrikDas/Info-Retrieval-Group-Project) | repo only | [repo](https://github.com/AtrikDas/Info-Retrieval-Group-Project) | `Roff` | Information retrieval group project. |
+| 06 | [IntelligentAgents](https://github.com/kush0511/IntelligentAgents) | repo only | [repo](https://github.com/kush0511/IntelligentAgents) | `Java` | Policy and value iteration agent for Mazeworld. |
+
+## Stack
+
+`markets` / `public data` / `automation` / `static publishing` / `small tools`
 
 <p>
-  <img alt="HTML" src="https://img.shields.io/badge/HTML-111111?style=flat-square&logo=html5&logoColor=E34C26">
-  <img alt="CSS" src="https://img.shields.io/badge/CSS-111111?style=flat-square&logo=css&logoColor=663399">
-  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-111111?style=flat-square&logo=typescript&logoColor=3178C6">
-  <img alt="Python" src="https://img.shields.io/badge/Python-111111?style=flat-square&logo=python&logoColor=D7A83B">
+  <img alt="HTML" src="https://img.shields.io/badge/HTML-111111?style=flat-square&labelColor=D7A83B&color=111111">
+  <img alt="CSS" src="https://img.shields.io/badge/CSS-111111?style=flat-square&labelColor=D7A83B&color=111111">
+  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-111111?style=flat-square&labelColor=D7A83B&color=111111">
+  <img alt="Python" src="https://img.shields.io/badge/Python-111111?style=flat-square&labelColor=D7A83B&color=111111">
+  <img alt="Java" src="https://img.shields.io/badge/Java-111111?style=flat-square&labelColor=D7A83B&color=111111">
 </p>
+
+## Add
+
+Edit `profile.config.json`, then run:
+
+```bash
+node scripts/render-profile.mjs
+```

@@ -1,0 +1,72 @@
+{
+  "name": "Kushal",
+  "tagline": "markets / public data / automation",
+  "intro": "Data tools, market dashboards, and small useful interfaces.",
+  "theme": {
+    "name": "Random Access Projects",
+    "description": "Kushal project console"
+  },
+  "livePages": [
+    {
+      "track": "01",
+      "name": "Singapore Public Data Atlas",
+      "repo": "https://github.com/kush0511/singapore-public-data-atlas",
+      "page": "https://kush0511.github.io/singapore-public-data-atlas/",
+      "stack": "HTML",
+      "description": "Singapore public data explorer."
+    },
+    {
+      "track": "02",
+      "name": "SORA Rates",
+      "repo": "https://github.com/kush0511/sora-rates",
+      "page": "https://kush0511.github.io/sora-rates/",
+      "stack": "CSS",
+      "description": "SORA rate reference."
+    },
+    {
+      "track": "03",
+      "name": "SPY Valuation Bands",
+      "repo": "https://github.com/kush0511/spy-valuation-bands",
+      "page": "https://kush0511.github.io/spy-valuation-bands/",
+      "stack": "TypeScript",
+      "description": "S&P 500 forward P/E bands."
+    }
+  ],
+  "pinnedProjects": [
+    {
+      "track": "04",
+      "name": "edge-prop-scraper",
+      "repo": "https://github.com/kush0511/edge-prop-scraper",
+      "stack": "HTML",
+      "description": "EdgeProp SG property-data scraper."
+    },
+    {
+      "track": "05",
+      "name": "Info-Retrieval-Group-Project",
+      "repo": "https://github.com/AtrikDas/Info-Retrieval-Group-Project",
+      "stack": "Roff",
+      "description": "Information retrieval group project."
+    },
+    {
+      "track": "06",
+      "name": "IntelligentAgents",
+      "repo": "https://github.com/kush0511/IntelligentAgents",
+      "stack": "Java",
+      "description": "Policy and value iteration agent for Mazeworld."
+    }
+  ],
+  "signalChain": [
+    "markets",
+    "public data",
+    "automation",
+    "static publishing",
+    "small tools"
+  ],
+  "stack": [
+    "HTML",
+    "CSS",
+    "TypeScript",
+    "Python",
+    "Java"
+  ]
+}
